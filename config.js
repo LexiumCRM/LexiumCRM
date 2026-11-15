@@ -9,8 +9,8 @@ window.LX = {
   SUPABASE_ANON_KEY: 'sb_publishable_Um1sEQy_xHqgnUxAk7pf4A_A5tixcgP',
   // Oʻquvchi/xodim loginlari uchun ichki email domenlari (haqiqiy xat yuborilmaydi).
   // Edge Function dagi qiymat bilan bir xil boʻlishi shart.
-  STUDENT_DOMAIN: '://lexiumcrm.com',
-  STAFF_DOMAIN: '://lexiumcrm.com',
+  STUDENT_DOMAIN: 'students.lexiumcrm.test',
+  STAFF_DOMAIN: 'staff.lexiumcrm.test',
   // Bepul Supabase tarifida bitta fayl chegarasi 50 MB. Pro tarifda oshirishingiz mumkin.
   MAX_FILE_MB: 50
 };
