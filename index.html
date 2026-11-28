@@ -62,9 +62,70 @@ body{overflow-x:hidden}
 .coin{display:inline-flex;width:24px;height:24px;border-radius:50%;align-items:center;justify-content:center;background:radial-gradient(circle at 30% 30%,#fde047,#eab308);border:2px solid #ca8a04;font-size:12px;font-weight:800;color:#854d0e}
 .nw{border-radius:16px;box-shadow:0 2px 12px rgba(0,0,0,.07)}.nw.pin{border-left:4px solid #eab308}.nw .au{display:flex;align-items:center;gap:10px}.nw .ava{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--pr),#a855f7);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
 .mus{margin-top:10px;padding:12px;border-radius:14px;background:linear-gradient(135deg,rgba(99,102,241,.16),rgba(168,85,247,.16));border:1px solid var(--bd);display:grid;gap:8px}.mic{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--pr),#a855f7);display:flex;align-items:center;justify-content:center;font-size:18px;flex:none}
+
+/* ===== Premium Academic Dark background + seasons ===== */
+#fx{position:fixed;inset:0;z-index:-1;overflow:hidden;display:none;pointer-events:none;background:radial-gradient(ellipse 70% 50% at 50% 0%,rgba(129,140,248,.13),transparent 70%),radial-gradient(ellipse 50% 40% at 100% 100%,rgba(99,102,241,.10),transparent 70%),linear-gradient(160deg,#0d1226 0%,#10131c 55%,#0b0d14 100%)}
+html.fx-on #fx{display:block}html.fx-on body{background:transparent}html.fx-on{background:#0b0d14}
+#fx .ln{position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(165,180,252,.025) 0 1px,transparent 1px 38px),repeating-linear-gradient(-45deg,rgba(165,180,252,.02) 0 1px,transparent 1px 38px)}
+#fx svg.ar{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#a5b4fc;stroke-width:1;opacity:.06}
+#fx .gl{position:absolute;left:-10%;right:-10%;bottom:-30%;height:60%;background:linear-gradient(0deg,rgba(129,140,248,.08),transparent);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+#fxt{position:absolute;inset:0;transition:background 2s}
+html.s-winter #fxt{background:radial-gradient(ellipse 80% 40% at 50% 0%,rgba(186,214,255,.07),transparent 70%)}
+html.s-spring #fxt{background:radial-gradient(ellipse 60% 50% at 0% 100%,rgba(74,222,128,.09),transparent 70%),radial-gradient(ellipse 50% 40% at 100% 0%,rgba(244,143,177,.08),transparent 70%)}
+html.s-summer #fxt{background:radial-gradient(ellipse 70% 55% at 50% 100%,rgba(34,197,94,.11),transparent 70%),radial-gradient(ellipse 50% 40% at 0% 0%,rgba(74,222,128,.06),transparent 70%)}
+html.s-autumn #fxt{background:radial-gradient(ellipse 70% 50% at 100% 100%,rgba(217,160,60,.09),transparent 70%),radial-gradient(ellipse 50% 40% at 0% 0%,rgba(180,110,50,.07),transparent 70%)}
+#fxp{position:absolute;inset:0}
+#fxp .p{position:absolute;top:-6vh;left:var(--x);width:var(--s);height:var(--s);opacity:.0;animation:fxfall var(--d) linear var(--l) infinite;will-change:transform}
+#fxp .snow{border-radius:50%;background:#e8f0ff;filter:blur(.4px)}
+#fxp .petal{border-radius:150% 0 150% 0;background:linear-gradient(135deg,#f9c5d5,#f48fb1)}
+#fxp .pol{border-radius:50%;background:#86efac}
+#fxp .leaf{font-size:var(--s);width:auto;height:auto;line-height:1;filter:saturate(.8) hue-rotate(var(--h,0deg))}
+@keyframes fxfall{0%{transform:translate3d(0,0,0) rotate(0);opacity:0}8%{opacity:var(--o,.7)}92%{opacity:var(--o,.7)}100%{transform:translate3d(var(--dx),108vh,0) rotate(var(--r,360deg));opacity:0}}
+#fxp .ev{position:absolute;left:0;top:var(--y);opacity:.85;animation:fxfly var(--d) linear forwards;will-change:transform}
+#fxp .ev>*{display:block}
+@keyframes fxfly{from{transform:translateX(-14vw)}to{transform:translateX(114vw)}}
+#fxp .ev.rv{animation-direction:reverse;left:0}#fxp .ev.rv>*{transform:scaleX(-1)}
+.bob{animation:fxbob 2.4s ease-in-out infinite}@keyframes fxbob{50%{transform:translateY(-9px)}}
+.wing{transform-origin:12px 6px;animation:fxwing .5s ease-in-out infinite alternate}@keyframes fxwing{to{transform:scaleY(.35)}}
+.flt{animation:fxflt 1.1s ease-in-out infinite alternate;display:inline-block}@keyframes fxflt{to{transform:translateY(-14px) scaleX(.6)}}
+@keyframes fxglow{0%,100%{text-shadow:1px 0 rgba(34,211,238,.55),-1px 0 rgba(236,72,153,.5),0 0 12px rgba(129,140,248,.6)}50%{text-shadow:-1px 0 rgba(34,211,238,.55),1px 0 rgba(236,72,153,.5),0 0 18px rgba(129,140,248,.8)}}
+.lg2,.lg{animation:fxglow 2.6s ease-in-out infinite;letter-spacing:1.2px}
+.hgl{display:flex;align-items:center;justify-content:center;gap:8px}
+.hg{width:22px;height:30px;flex:none;animation:hgrot 3.2s ease-in-out infinite;stroke:var(--tx);fill:none;stroke-width:1.4;overflow:visible}
+.hg .sa{fill:#a5b4fc;stroke:none;transform-box:fill-box;transform-origin:50% 100%;animation:hgtop 3.2s linear infinite}
+.hg .sb{fill:#a5b4fc;stroke:none;transform-box:fill-box;transform-origin:50% 100%;animation:hgbot 3.2s linear infinite}
+.hg .st{stroke:#a5b4fc;stroke-dasharray:2 2;animation:hgst .4s linear infinite}
+@keyframes hgrot{0%,86%{transform:rotate(0)}100%{transform:rotate(180deg)}}
+@keyframes hgtop{0%{transform:scaleY(1)}86%,100%{transform:scaleY(.03)}}
+@keyframes hgbot{0%{transform:scaleY(.03)}86%,100%{transform:scaleY(1)}}
+@keyframes hgst{to{stroke-dashoffset:-4}}
+#fxb{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:25;width:38px;height:38px;border-radius:50%;border:1px solid var(--bd);background:var(--card);color:var(--tx);font-size:17px;cursor:pointer;opacity:.7}#fxb:hover{opacity:1}
+@media (prefers-reduced-motion:reduce){#fxp{display:none}.hg,.hg *{animation-duration:6s}}
+
+#lock h2{text-align:center;font-size:20px}
+.lart{position:relative;z-index:0;margin:-4px 0 -22px;-webkit-mask:linear-gradient(#000 80%,transparent);mask:linear-gradient(#000 80%,transparent)}
+.lart svg{display:block;width:100%;height:auto;overflow:visible}
+#lock .card{position:relative;z-index:1}
+html.fx-on #lock{background:rgba(11,13,20,.6)}
+.la-tab{animation:lafl 6s ease-in-out infinite}@keyframes lafl{50%{transform:translateY(-5px)}}
+.la-spn{transform-box:fill-box;transform-origin:center;animation:laspin 9s linear infinite}@keyframes laspin{to{transform:rotate(360deg)}}
+.la-spn.r{animation-direction:reverse;animation-duration:12s}
+.la-spk{transform-box:fill-box;transform-origin:50% 100%;animation:laspk 2.6s ease-in-out infinite alternate}
+@keyframes laspk{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.la-bar{animation:labar 3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:0 50%}@keyframes labar{from{transform:scaleX(.5)}to{transform:scaleX(1)}}
+.la-pulse{animation:lapl 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes lapl{50%{transform:scale(1.25)}}
+@media (prefers-reduced-motion:reduce){.la-tab,.la-spn,.la-spk,.la-bar,.la-pulse{animation:none}}
 </style>
 </head>
 <body>
+<div id="fx" aria-hidden="true"><div class="ln"></div><div id="fxt"></div>
+<svg class="ar" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"><defs><g id="col"><path d="M6 8h48v10H6zM12 18h36v8H12zM14 26h32v340H14zM6 366h48v12H6zM0 378h60v14H0z"/><path d="M22 30v332M30 30v332M38 30v332"/></g></defs>
+<g transform="translate(20,330) scale(1.4)"><use href="#col"/></g><g transform="translate(130,330) scale(1.4)"><use href="#col"/></g><g transform="translate(240,330) scale(1.4)"><use href="#col"/></g>
+<g transform="translate(1260,330) scale(1.4)"><use href="#col"/></g><g transform="translate(1370,330) scale(1.4)"><use href="#col"/></g><g transform="translate(1480,330) scale(1.4)"><use href="#col"/></g>
+<g transform="translate(1180,90)"><path d="M0 40h120M60 0v40M60 8h-40M60 8h40M20 8l-14 30h28zM100 8l-14 30h28z"/><path d="M60 40v60M40 100h40"/></g>
+<g transform="translate(300,120)"><path d="M0 10Q50 -4 100 10v60Q50 56 0 70zM100 10Q150 -4 200 10v60q-50-14-100 0M100 10v60"/></g></svg>
+<div class="gl"></div><div id="fxp"></div></div>
+<button id="fxb" onclick="fxToggle()" aria-label="Animatsiya" title="Fon animatsiyasini oʻchirish/yoqish">🎨</button>
 <div class="wrap" id="main" style="display:none">
 <div style="margin-bottom:14px"><div style="display:flex;align-items:center;gap:8px"><h1 class="lg2" onclick="go('news')"><span id="lgh"></span><span class="caret"></span></h1><button id="hb" class="btn" onclick="toggleDrawer()" aria-label="Menyu" style="font-size:20px;padding:6px 14px;line-height:1.2">☰</button></div><div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:8px"><button id="bk" class="btn g" onclick="goBack()" style="display:none;color:var(--tx)">← Ortga</button><span id="rl" class="tag t-wa"></span><span id="sync" class="mu" style="font-size:12px"></span><button id="hset" class="btn" onclick="go('settings')" style="display:none">⚙ Sozlamalar</button><button class="btn g" style="color:var(--tx)" onclick="logout()">Chiqish</button></div></div>
 <div id="motto" class="mot" style="display:none"></div><div id="drw"></div>
@@ -72,11 +133,11 @@ body{overflow-x:hidden}
 <div id="app"></div>
 <div id="toast"></div>
 
-<p class="mu">Ma’lumotlar faqat shu brauzerda saqlanadi.</p>
+
 </div>
-<div id="lock"><div style="max-width:380px;margin:0 auto;padding-top:3vh"><div style="display:flex;justify-content:flex-end"><button id="oth" class="btn g" style="color:var(--tx)" onclick="toggleOther()">Xodim kirishi</button></div><h1 class="lg"><span id="lgt"></span><span class="caret"></span></h1><div class="mu" style="text-align:center;margin:0 0 20px">Oʻquv markazi boshqaruv tizimi</div>
-<div class="card" id="lstud"><h2 style="text-align:center;font-size:20px">Login</h2><label>Oʻquvchi ID raqami</label><input id="lid" inputmode="numeric" maxlength="6" placeholder="6 xonali ID" autocomplete="username"><label style="margin-top:8px">Parol</label><input id="lpw" type="password" autocomplete="current-password" onkeydown="if(event.key==='Enter')doLoginStud()"><div id="ls" class="mu" style="margin:6px 0;min-height:18px"></div><button class="btn" id="lbs" style="width:100%;padding:12px" onclick="doLoginStud()">🎓 Oʻquvchi</button></div>
-<div class="card" id="lstaff" style="display:none"><h2>Xodim kirishi</h2><label>Login</label><input id="ln" autocomplete="username" autocapitalize="none"><label style="margin-top:8px">Parol</label><input id="lk" type="password" autocomplete="current-password" onkeydown="if(event.key==='Enter')doLoginStaff()"><div id="lm" class="mu" style="margin:6px 0;min-height:18px"></div><button class="btn" id="lbt" style="width:100%" onclick="doLoginStaff()">Kirish</button></div></div></div>
+<div id="lock"><div style="max-width:440px;margin:0 auto;padding-top:2vh"><h1 class="lg"><span id="lgt"></span><span class="caret"></span></h1><div class="mu" style="text-align:center;margin:0 0 6px">Oʻquv markazi boshqaruv tizimi</div><div id="lart" class="lart"></div>
+<div class="card" id="lstud"><h2 style="text-align:center;font-size:20px">Login</h2><label>Oʻquvchi ID raqami</label><input id="lid" inputmode="numeric" maxlength="6" placeholder="6 xonali ID" autocomplete="username"><label style="margin-top:8px">Parol</label><input id="lpw" type="password" autocomplete="current-password" onkeydown="if(event.key==='Enter')doLoginStud()"><div id="ls" class="mu" style="margin:6px 0;min-height:18px"></div><button class="btn" id="lbs" style="width:100%;padding:12px" onclick="doLoginStud()">Kirish</button></div>
+<div class="card" id="lstaff" style="display:none"><h2 style="text-align:center;font-size:20px">Xodim kirishi</h2><label>Login</label><input id="ln" autocomplete="username" autocapitalize="none"><label style="margin-top:8px">Parol</label><input id="lk" type="password" autocomplete="current-password" onkeydown="if(event.key==='Enter')doLoginStaff()"><div id="lm" class="mu" style="margin:6px 0;min-height:18px"></div><button class="btn" id="lbt" style="width:100%;padding:12px" onclick="doLoginStaff()">Kirish</button></div><div style="text-align:center;margin-top:2px"><button id="oth" class="btn g" style="color:var(--tx)" onclick="toggleOther()">Xodim kirishi</button></div></div></div>
 <script src="config.js"></script>
 <script>
 var armed=null;function msg(t){var e=document.getElementById("toast");e.textContent=t;e.style.display="block";clearTimeout(window._t);window._t=setTimeout(function(){e.style.display="none"},2500)}
@@ -626,7 +687,7 @@ function snapOf(n){var m={};TBL[n].rows().forEach(function(r){m[TBL[n].key(r)]={
 async function reloadAll(){try{await loadAll();render()}catch(e){msg('Yangilab boʻlmadi: '+e.message)}}
 
 /* ---------- saqlash (farq asosida) ---------- */
-function setSync(st,txt){var e=document.getElementById('sync');if(!e)return;e.textContent=st==='wait'?'⏳ Saqlanmoqda…':st==='ok'?'✓ Saqlandi':st==='err'?'⚠ '+(txt||'Xato'):'';e.style.color=st==='err'?'var(--er)':'var(--mu)'}
+function setSync(st,txt){var e=document.getElementById('sync');if(!e)return;if(st==='wait'){e.innerHTML=hgHTML('Saqlanmoqda…');e.style.color='var(--mu)';return}e.textContent=st==='ok'?'✓ Saqlandi':st==='err'?'⚠ '+(txt||'Xato'):'';e.style.color=st==='err'?'var(--er)':'var(--mu)'}
 function save(){SYNC.dirty=true;setSync('wait');clearTimeout(SYNC.timer);SYNC.timer=setTimeout(syncNow,500)}
 function normalizeLocal(){S.students.forEach(function(s){s.adjLog=s.adjLog||[];s.adjLog.forEach(function(a){if(!a.id)a.id=uid()});s.adj=s.adjLog.reduce(function(t,a){return t+a.a},0)})}
 async function syncNow(){if(!role||!API.ses)return;if(SYNC.busy){SYNC.again=true;return}
@@ -828,7 +889,7 @@ var L=(AUD||[]).filter(function(a){return !afu||String(a.user_name||'').toLowerC
 var tn=['auth'].concat(DEP);
 var rows=L.map(function(a){var o=auOpen===a.id;return '<tr onclick="auOpen='+(o?0:a.id)+';render()" style="cursor:pointer"><td>'+fmtT(a.at)+'</td><td><b>'+esc(a.user_name||'tizim')+'</b><div class="mu">'+esc(a.user_role||'')+'</div></td><td><span class="tag t-'+(a.action==='DELETE'?'er':a.action==='INSERT'?'ok':'wa')+'">'+a.action+'</span></td><td>'+esc(a.table_name||'')+'</td></tr>'+(o?'<tr><td colspan="4"><pre style="white-space:pre-wrap;font-size:11px;margin:0">'+esc(JSON.stringify({old:a.old_data,new:a.new_data},null,1))+'</pre></td></tr>':'')}).join('');
 return '<div class="card"><h2>🧾 Audit log</h2><div class="grid"><div><label>Jadval</label><select onchange="aft=this.value;AUD=null;render()"><option value="">Hammasi</option>'+tn.map(function(x){return '<option'+(x===aft?' selected':'')+'>'+x+'</option>'}).join('')+'</select></div><div><label>Foydalanuvchi</label><input value="'+esc(afu)+'" onchange="afu=this.value;render()" placeholder="ism..."></div><button class="btn" onclick="AUD=null;render()">Yangilash</button></div><div class="mu" style="margin-top:6px">Oxirgi 300 ta amal. Yozuvlarni hech kim oʻzgartira yoki oʻchira olmaydi.</div></div>'+
-'<div class="card">'+(AUD===null?'<div class="empty">Yuklanmoqda…</div>':rows?'<div class="scroll"><table><tr><th>Vaqt</th><th>Kim</th><th>Amal</th><th>Jadval</th></tr>'+rows+'</table></div>':'<div class="empty">Yozuv yoʻq.</div>')+'</div>'}
+'<div class="card">'+(AUD===null?'<div class="empty">'+hgHTML('Yuklanmoqda…')+'</div>':rows?'<div class="scroll"><table><tr><th>Vaqt</th><th>Kim</th><th>Amal</th><th>Jadval</th></tr>'+rows+'</table></div>':'<div class="empty">Yozuv yoʻq.</div>')+'</div>'}
 
 /* ---------- USTOZLAR KABINETI ---------- */
 function vCabinet(){var G=S.groups.filter(function(g){return role!=='ustoz'||g.tid===ME.staffId}),today=localDate(),w=wd(today);
@@ -839,6 +900,71 @@ function go2(t){tab=t;armed=null;render()}
 
 if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
 lockInit();
+</script>
+<script>
+(function(){
+var K='lx_fx',h=document.documentElement,P=document.getElementById('fxp'),ti=[];
+function get(){try{return localStorage.getItem(K)}catch(e){return null}}
+function put(v){try{localStorage.setItem(K,v)}catch(e){}}
+function R(a,b){return a+Math.random()*(b-a)}
+function season(){var q=/[?&]season=(\w+)/.exec(location.search);if(q)return q[1];var m=new Date().getMonth();return m<2||m===11?'winter':m<5?'spring':m<8?'summer':'autumn'}
+var SE=season(),W=innerWidth<600;
+function parts(){P.innerHTML='';var n={winter:38,spring:16,summer:14,autumn:9}[SE];if(W)n=Math.ceil(n*.6);
+ for(var i=0;i<n;i++){var e=document.createElement('div'),sz;e.className='p';
+  if(SE==='winter'){e.className+=' snow';sz=R(2,5)}else if(SE==='spring'){e.className+=' petal';sz=R(8,13)}else if(SE==='summer'){e.className+=' pol';sz=R(2,4);e.style.setProperty('--o','.5')}else{e.className+=' leaf';sz=R(15,22);e.textContent='\uD83C\uDF41';e.style.setProperty('--h',Math.round(R(0,40))+'deg');e.style.setProperty('--o','.55')}
+  e.style.setProperty('--x',R(0,100).toFixed(1)+'vw');e.style.setProperty('--s',sz.toFixed(1)+'px');e.style.setProperty('--dx',R(-12,12).toFixed(1)+'vw');
+  e.style.setProperty('--d',R(SE==='winter'?9:12,SE==='winter'?18:24).toFixed(1)+'s');e.style.setProperty('--l',(-R(0,24)).toFixed(1)+'s');e.style.setProperty('--r',Math.round(R(-540,540))+'deg');P.appendChild(e)}}
+var BIRD='<svg width="26" height="14" viewBox="0 0 24 12"><path class="wing" d="M0 6Q6 0 12 6Q18 0 24 6" fill="none" stroke="#c7d2fe" stroke-width="1.6" stroke-linecap="round"/></svg>';
+var STORK='<svg width="44" height="26" viewBox="0 0 44 26"><path class="wing" d="M2 10Q12 0 22 10Q32 0 42 10" fill="none" stroke="#e0e7ff" stroke-width="2" stroke-linecap="round"/><path d="M22 10l-1 4M22 10l1 4M22 10l2 14" stroke="#e0e7ff" stroke-width="1" fill="none"/></svg>';
+function fly(html,dur,y,n,rv){var e=document.createElement('div');e.className='ev'+(rv?' rv':'');e.style.setProperty('--d',dur+'s');e.style.setProperty('--y',y+'vh');e.innerHTML='<div class="bob">'+html+'</div>';P.appendChild(e);setTimeout(function(){e.remove()},dur*1000+500)}
+function ev(){if(document.hidden||!h.classList.contains('fx-on'))return;var rv=Math.random()<.5,y=R(6,34);
+ if(SE==='winter')fly('<span style="font-size:22px">\uD83C\uDF85\uD83D\uDEF7</span>',22,y,1,rv);
+ else if(SE==='spring'){for(var i=0;i<3;i++)setTimeout(function(){fly('<span class="flt" style="font-size:'+Math.round(R(14,20))+'px">\uD83E\uDD8B</span>',R(16,24),R(10,60),1,Math.random()<.5)},i*1500)}
+ else if(SE==='summer'){for(var j=0;j<4;j++)(function(j){setTimeout(function(){fly(BIRD,16,y+j*2.5,1,rv)},j*600)})(j);setTimeout(function(){fly(STORK,24,R(8,22),1,rv)},3500)}}
+function start(){stop();parts();var per=SE==='summer'?120000:60000;if(SE!=='autumn'){ti.push(setTimeout(ev,6000));ti.push(setInterval(ev,per))}}
+function stop(){ti.forEach(function(t){clearTimeout(t);clearInterval(t)});ti=[];P.innerHTML=''}
+function apply(on){h.classList.toggle('fx-on',on);h.classList.add('s-'+SE);
+ if(on){if(!h.hasAttribute('data-theme')){h.setAttribute('data-theme','dark');h._fxSet=1}start()}
+ else{if(h._fxSet){h.removeAttribute('data-theme');h._fxSet=0}stop()}}
+window.fxToggle=function(){var on=!h.classList.contains('fx-on');put(on?'1':'0');apply(on)};
+apply(get()!=='0');
+/* Qum soat yuklanish animatsiyasi */
+var HG='<svg class="hg" viewBox="0 0 24 32"><path d="M4 2h16M4 30h16"/><path d="M6 2v4c0 4 4 7 6 10-2 3-6 6-6 10v4h12v-4c0-4-4-7-6-10 2-3 6-6 6-10V2"/><path class="sa" d="M8 5h8c-.5 3-3 5-4 7-1-2-3.5-4-4-7z"/><path class="st" d="M12 14v10"/><path class="sb" d="M8 27h8c-.5-3-2-5-4-6-2 1-3.5 3-4 6z"/></svg>';
+window.hgHTML=function(t){return '<span class="hgl">'+HG+(t?'<span>'+t+'</span>':'')+'</span>'};
+var _lm=window.lockMsg;
+if(typeof _lm==='function')window.lockMsg=function(id,t){var e=document.getElementById(id);if(e&&/ekshirilmoqda|Kutilmoqda/.test(t||'')){e.innerHTML=window.hgHTML(t)}else _lm(id,t)};
+})();
+</script>
+<script>
+(function(){
+var A=document.getElementById('lart');if(!A)return;
+function pie(cx,cy,r,h,cols,side,fr,rv){var t=0,d='',i,a0,a1,x1,y1,x2,y2;
+ for(i=0;i<fr.length;i++){a0=t*6.2832;t+=fr[i];a1=t*6.2832;x1=r*Math.cos(a0);y1=r*Math.sin(a0);x2=r*Math.cos(a1);y2=r*Math.sin(a1);
+  d+='<path d="M0 0L'+x1.toFixed(1)+' '+y1.toFixed(1)+'A'+r+' '+r+' 0 '+(fr[i]>.5?1:0)+' 1 '+x2.toFixed(1)+' '+y2.toFixed(1)+'Z" fill="'+cols[i]+'"/>'}
+ var ry=r*.5;
+ return '<path d="M'+(cx-r)+' '+cy+'v'+h+'a'+r+' '+ry+' 0 0 0 '+2*r+' 0v-'+h+'z" fill="'+side+'"/><g transform="translate('+cx+' '+cy+') scale(1 .5)"><g class="la-spn'+(rv?' r':'')+'">'+d+'</g></g>'}
+function spk(x,b,h,c,dl){return '<polygon class="la-spk" style="animation-delay:'+dl+'s" points="'+x+','+b+' '+(x+10)+','+(b-3)+' '+(x+4)+','+(b-h)+'" fill="'+c+'"/>'}
+var sp='',cs=['#fbbf24','#6366f1','#22b8f0','#fb923c','#84cc16'],k=0,g;
+[[262,128],[318,138],[374,150]].forEach(function(o,gi){var hs=[[52,86,60],[70,92,44],[48,70,64]][gi];for(g=0;g<3;g++){sp+=spk(o[0]+g*13,o[1]+g*4,hs[g],cs[(gi+g*2)%5],(k++*.37).toFixed(2))}});
+A.innerHTML='<svg viewBox="0 0 440 270" role="img" aria-label="Lexium CRM statistikasi">'
++'<ellipse cx="225" cy="238" rx="150" ry="22" fill="#000" opacity=".25"/>'
++'<g class="la-tab"><polygon points="66,176 66,187 214,252 362,181 362,170" fill="#22b8f0"/><polygon points="66,176 214,108 362,170 214,238" fill="#d3e0f5"/><polygon points="90,176 214,119 338,171 214,227" fill="#fff"/>'
++'<g fill="#6b7280" font-size="8" font-family="system-ui,sans-serif"><text id="la_t1" x="128" y="186"></text><text id="la_t2" x="178" y="205"></text><text id="la_t3" x="230" y="200"></text></g>'
++'<rect class="la-bar" x="124" y="196" width="34" height="4" rx="2" fill="#22b8f0"/><rect class="la-bar" style="animation-delay:.8s" x="190" y="213" width="30" height="4" rx="2" fill="#a5b4fc"/><circle class="la-pulse" cx="256" cy="186" r="4" fill="#f97316"/>'
++pie(172,146,34,17,['#fbbf24','#84cc16','#6366f1'],'#5a9a2f',[.4,.45,.15],0)
++pie(262,170,32,18,['#fb923c','#22b8f0','#fbbf24'],'#0f8ccc',[.3,.5,.2],1)
++sp
++'<g fill="#9aa1b2" font-size="7" font-family="system-ui,sans-serif"><text x="262" y="164">2016</text><text x="318" y="175">2017</text><text x="374" y="187">2018</text><text x="236" y="70">80</text><text x="236" y="92">60</text><text x="236" y="114">40</text></g></g></svg>';
+function typer(id,list,off){var el=document.getElementById(id),i=off%list.length,n=0,dir=1;if(!el)return;
+ (function step(){var lock=document.getElementById('lock');if(!lock||lock.style.display==='none'||document.hidden||!document.getElementById(id)){setTimeout(step,1500);return}
+  var w=list[i];n+=dir;el.textContent=w.slice(0,n);
+  if(dir===1&&n>=w.length){dir=-1;return void setTimeout(step,1400)}
+  if(dir===-1&&n<=0){dir=1;i=(i+1)%list.length;return void setTimeout(step,300)}
+  setTimeout(step,dir===1?90:35)})()}
+typer('la_t1',['Davomat 96%','Guruhlar: 8','Nazorat natijasi'],0);
+typer('la_t2',['Toʻlov: qabul qilindi','Qarzdorlik: 0','Oylik hisobot'],1);
+typer('la_t3',['+12 koin','Yangi oʻquvchi','Ustoz davomati'],2);
+})();
 </script>
 </body>
 </html>
